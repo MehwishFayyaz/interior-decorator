@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏠✨ AI Interior Decorator
 
-## Getting Started
+Transform any space with AI-powered interior design! Upload photos of rooms, walls, gardens, or any space and get beautifully decorated versions in different styles.
 
-First, run the development server:
+## 🚀 Features
 
+- **🖼️ Easy Image Upload**: Drag & drop or click to upload photos
+- **🎨 Multiple Decoration Styles**: 8 different styles to choose from:
+  - Modern Minimalist
+  - Vintage Retro
+  - Ultra Minimalist
+  - Bohemian
+  - Industrial
+  - Scandinavian
+  - Tropical Paradise
+  - Luxury Premium
+- **⚡ Real-time Generation**: AI-powered image transformation
+- **📱 Responsive Design**: Works on desktop, tablet, and mobile
+- **🌙 Dark Mode Support**: Automatic theme switching
+- **💾 Download & Share**: Save and share your decorated spaces
+
+## 🛠️ Technology Stack
+
+- **Frontend**: Next.js 15, React 19, TypeScript
+- **Styling**: Tailwind CSS 4
+- **AI Integration**: OpenAI DALL-E, Replicate, Hugging Face
+- **Image Processing**: Built-in browser APIs
+
+## 🔧 Setup Instructions
+
+### 1. Install Dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure AI Service (Required for real AI generation)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Choose one of the following AI services:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+#### Option A: OpenAI DALL-E (Recommended)
+1. Get API key from [OpenAI](https://platform.openai.com/)
+2. Create `.env.local` file:
+```bash
+OPENAI_API_KEY=your_openai_api_key_here
+```
 
-## Learn More
+#### Option B: Replicate
+1. Get API key from [Replicate](https://replicate.com/)
+2. Create `.env.local` file:
+```bash
+REPLICATE_API_TOKEN=your_replicate_token_here
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 3. Run the Development Server
+```bash
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Visit [http://localhost:3000](http://localhost:3000) to see the app!
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📱 How to Use
 
-## Deploy on Vercel
+1. **Upload Image**: Drag & drop an image or click to browse
+2. **Choose Style**: Select from 8 different decoration styles
+3. **Generate**: Click "Generate Decorated Design" 
+4. **View Results**: Toggle between original and decorated versions
+5. **Download & Share**: Save and share your decorated images
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎨 Decoration Styles
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **🏢 Modern**: Clean lines, minimalist design
+- **🕰️ Vintage**: Classic retro styling from 1950s-70s
+- **⚪ Minimalist**: Ultra-simple, uncluttered spaces
+- **🌈 Bohemian**: Eclectic artistic style with colorful textiles
+- **⚙️ Industrial**: Raw urban aesthetic with exposed materials
+- **❄️ Scandinavian**: Light, cozy, functional design
+- **🌴 Tropical**: Lush, natural, vibrant style
+- **👑 Luxury**: Elegant premium finishes
+
+---
+
+**Transform your space, one click at a time! 🏠✨**
